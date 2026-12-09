@@ -1,0 +1,124 @@
+{
+  "notices": [
+    {
+      "id": "n_001",
+      "category": "classes",
+      "title_en": "Class rescheduled",
+      "title_bn": "ক্লাসের সময় পরিবর্তন",
+      "body_en": "Tomorrow's Math class moves from 4 PM to 5 PM.",
+      "body_bn": "আগামীকালের গণিত ক্লাস বিকাল ৪টার বদলে ৫টায় হবে।",
+      "published_at": "09:45:00",
+      "is_read": false
+    },
+    {
+      "id": "n_002",
+      "category": "general",
+      "title_en": "Holiday notice",
+      "title_bn": "ছুটির বিজ্ঞপ্তি",
+      "body_en": "Classes will be off on Monday for the national holiday.",
+      "body_bn": "জাতীয় ছুটির কারণে সোমবার ক্লাস বন্ধ থাকবে।",
+      "published_at": "11:59:59",
+      "is_read": true
+    },
+    {
+      "id": "n_003",
+      "category": "exams",
+      "title_en": "Exam reminder",
+      "title_bn": "পরীক্ষার অনুস্মারক",
+      "body_en": "Model Test 2 starts tomorrow at 10 AM. Be ready 10 minutes early.",
+      "body_bn": "মডেল টেস্ট ২ আগামীকাল সকাল ১০টায় শুরু হবে। ১০ মিনিট আগে প্রস্তুত থাকুন।",
+      "published_at": "16:00:01",
+      "is_read": false
+    },
+    {
+      "id": "n_004",
+      "category": "general",
+      "title_en": "App update available",
+      "title_bn": "অ্যাপের নতুন সংস্করণ এসেছে",
+      "body_en": "Update the app to get the latest fixes and features.",
+      "body_bn": "সর্বশেষ ফিক্স ও ফিচার পেতে অ্যাপ আপডেট করুন।",
+      "published_at": "17:30:00",
+      "is_read": true
+    },
+    {
+      "id": "n_005",
+      "category": "classes",
+      "title_en": "Live class recording available",
+      "title_bn": "লাইভ ক্লাসের রেকর্ডিং পাওয়া যাচ্ছে",
+      "body_en": "Yesterday's English class recording is now available.",
+      "body_bn": "গতকালের ইংরেজি ক্লাসের রেকর্ডিং এখন পাওয়া যাচ্ছে।",
+      "published_at": "19:00:00",
+      "is_read": true
+    },
+    {
+      "id": "n_006",
+      "category": "exams",
+      "title_en": "Result published",
+      "title_bn": "ফলাফল প্রকাশিত",
+      "body_en": "Model Test 1 results are on the notice board. Collect your answer sheets from the office.",
+      "body_bn": "মডেল টেস্ট ১-এর ফলাফল নোটিশ বোর্ডে দেওয়া হয়েছে। উত্তরপত্র অফিস থেকে সংগ্রহ করুন।",
+      "published_at": "08:30:00",
+      "is_read": false
+    },
+    {
+      "id": "n_007",
+      "category": "classes",
+      "title_en": "Science lab on Thursday",
+      "title_bn": "বৃহস্পতিবার বিজ্ঞান ল্যাব",
+      "body_en": "Thursday's Science class will be held in the lab. Please bring your lab notebook.",
+      "body_bn": "বৃহস্পতিবারের বিজ্ঞান ক্লাস ল্যাবে হবে। অনুগ্রহ করে ল্যাব খাতা সাথে আনুন।",
+      "published_at": "10:15:00",
+      "is_read": false
+    },
+    {
+      "id": "n_008",
+      "category": "general",
+      "title_en": "Library hours extended",
+      "title_bn": "লাইব্রেরির সময় বাড়ানো হয়েছে",
+      "body_en": "The library will stay open until 6 PM during exam week.",
+      "body_bn": "পরীক্ষার সপ্তাহে লাইব্রেরি সন্ধ্যা ৬টা পর্যন্ত খোলা থাকবে।",
+      "published_at": "13:20:00",
+      "is_read": true
+    },
+    {
+      "id": "n_009",
+      "category": "exams",
+      "title_en": "Exam routine posted",
+      "title_bn": "পরীক্ষার রুটিন প্রকাশিত",
+      "body_en": "The final exam routine is now on the notice board. Check your dates and rooms carefully.",
+      "body_bn": "চূড়ান্ত পরীক্ষার রুটিন নোটিশ বোর্ডে দেওয়া হয়েছে। তারিখ ও কক্ষ ভালোভাবে দেখে নিন।",
+      "published_at": "14:05:00",
+      "is_read": false
+    },
+    {
+      "id": "n_010",
+      "category": "classes",
+      "title_en": "Extra Physics class",
+      "title_bn": "অতিরিক্ত পদার্থবিজ্ঞান ক্লাস",
+      "body_en": "An extra Physics class will run on Saturday from 10 AM to 11:30 AM for Class 10.",
+      "body_bn": "দশম শ্রেণির জন্য শনিবার সকাল ১০টা থেকে ১১টা ৩০ মিনিট পর্যন্ত অতিরিক্ত পদার্থবিজ্ঞান ক্লাস হবে।",
+      "published_at": "15:40:00",
+      "is_read": true
+    },
+    {
+      "id": "n_011",
+      "category": "general",
+      "title_en": "Sports day registration",
+      "title_bn": "ক্রীড়া দিবসের নিবন্ধন",
+      "body_en": "Register for Sports Day with your class teacher by Wednesday. Parents are welcome to attend and cheer for their children on the day.",
+      "body_bn": "বুধবারের মধ্যে ক্লাস শিক্ষকের কাছে ক্রীড়া দিবসের জন্য নাম লেখান। অভিভাবকরা সেদিন উপস্থিত থেকে সন্তানদের উৎসাহ দিতে পারেন।",
+      "published_at": "16:50:00",
+      "is_read": false
+    },
+    {
+      "id": "n_012",
+      "category": "exams",
+      "title_en": "Practical exam schedule",
+      "title_bn": "ব্যবহারিক পরীক্ষার সময়সূচি",
+      "body_en": "Practical exams for Chemistry and Biology begin next Monday. Bring your admit card and lab coat.",
+      "body_bn": "রসায়ন ও জীববিজ্ঞানের ব্যবহারিক পরীক্ষা আগামী সোমবার শুরু হবে। প্রবেশপত্র ও ল্যাব কোট সাথে আনুন।",
+      "published_at": "18:10:00",
+      "is_read": true
+    }
+  ]
+}
