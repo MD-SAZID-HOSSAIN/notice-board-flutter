@@ -9,7 +9,7 @@ Assessment project. A single-screen notice board: students see notices, unread o
 - Decisions: `docs/decisions.md`. Read it and the checklist before starting any phase.
 - Where these rules settle a conflict or gap in the brief, follow these rules.
 - No bonus features unless the user asks. The one approved bonus is the Exams and Classes category chips, built in phase 5 only after phases 1 to 4 pass testing.
-- `PROMPTS.md` is written by the UserPromptSubmit hook in `.claude/`. Never edit it by hand.
+- `PROMPTS.md` is the AI usage log. A prompt hook used to write it, and that hook was removed (D-63), so it no longer grows. Never edit it by hand.
 
 ## Stack
 

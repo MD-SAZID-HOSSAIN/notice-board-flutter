@@ -88,12 +88,12 @@ The brief lists three screens; the wireframe sheets show six frames.
 
 ## 8. Deliverables
 
-- [ ] **DL1** (Req, P6) Git repo with at least 3 meaningful commits (currently 1). Commits only after approval.
-- [ ] **DL2** (Req, every phase) `flutter analyze` clean, code formatted.
-- [ ] **DL3** (Req, P6) README: how to run, key decisions, what I cut, what I would do with more time.
-- [ ] **DL4** (Req, P6) AI usage log in the README: all prompts, in a file, one by one. The brief says both "in the README" and "in a file" (D-23).
-- [ ] **DL5** (Req, P6) Screenshots of every screen on the Android phone, a Galaxy M12 (D-26). The Android version goes in the README.
-- [ ] **DL6** (Req, P6) 30-second screen recording on that Android phone, from a debug build because the debug switch exists only there.
+- [x] **DL1** (Req, P6) Git repo with at least 3 meaningful commits. Done: the user committed and pushed three feature commits (project setup, data layer, notices screen) on top of the two earlier ones.
+- [x] **DL2** (Req, every phase) `flutter analyze` clean, code formatted. Run again after the last change: analyze no issues, `dart format` changes nothing.
+- [x] **DL3** (Req, P6) README: how to run, key decisions, what I cut, what I would do with more time. Done in `README.md`, with known limitations.
+- [x] **DL4** (Req, P6) AI usage log in the README: all prompts, in a file, one by one. The brief says both "in the README" and "in a file" (D-23). Done: the README has an AI usage log section that links `PROMPTS.md`.
+- [ ] **DL5** (Req, P6) Screenshots of every screen on the Android phone, a Galaxy M12 (D-26). The Android version goes in the README. Progress: six screenshots (list, opened, save failed, loading, empty, error) are in `docs/screenshots/` and in the README. Still open: the phone's Android version, and the extra screens (caught up, Bangla, dark).
+- [ ] **DL6** (Req, P6) 30-second screen recording on that Android phone, from a debug build because the debug switch exists only there. Progress: `docs/notice-demo.mp4` is recorded on the Galaxy M12 and linked in the README, but it runs 17.5 s, not 30 s. Left open until the user decides whether that is enough.
 
 ## 9. Bonus
 

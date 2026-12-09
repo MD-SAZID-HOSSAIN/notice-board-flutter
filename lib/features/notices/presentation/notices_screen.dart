@@ -203,7 +203,7 @@ class _NoticesScreenState extends ConsumerState<NoticesScreen> {
   void _showSaveFailed({required bool many}) {
     _saveSnackBarSaysMany = many;
     final messenger = ScaffoldMessenger.of(context)..hideCurrentSnackBar();
-    _saveSnackBar = messenger.showSnackBar(
+    final controller = messenger.showSnackBar(
       SnackBar(
         content: Text(
           many
@@ -221,6 +221,14 @@ class _NoticesScreenState extends ConsumerState<NoticesScreen> {
         ),
       ),
     );
+    _saveSnackBar = controller;
+    // However it goes (its close icon, Retry, another snackbar taking its
+    // place), forget it. A controller's close() hides whichever snackbar is
+    // current and asserts that it is this one, so it must not be called on one
+    // that is already gone.
+    controller.closed.then((_) {
+      if (identical(_saveSnackBar, controller)) _saveSnackBar = null;
+    });
   }
 
   void _showRefreshFailed() {

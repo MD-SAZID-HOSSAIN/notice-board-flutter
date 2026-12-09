@@ -13,8 +13,8 @@ import 'package:notice_board/l10n/locale_keys.g.dart';
 class NoticesHeader extends ConsumerWidget {
   const NoticesHeader({super.key, this.onMarkAllRead});
 
-  /// What "Mark all read" does. Null disables the button. Phase 3 passes null
-  /// because saving arrives in phase 4.
+  /// What "Mark all read" does. Null disables the button, which the screen does
+  /// while nothing is unread or a Mark all read is already running.
   final VoidCallback? onMarkAllRead;
 
   @override

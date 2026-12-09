@@ -70,14 +70,14 @@ Map<String, ({String title, String body})> _givenBangla() {
   return rows;
 }
 
-/// The notices n_006 to n_012 as approved in `docs/drafts/notices-n006-n012.md`,
+/// The notices n_006 to n_012 as approved in `test/fixtures/notices-n006-n012.md`,
 /// in asset shape. The draft has three tables (details, English, Bangla).
 Map<String, Map<String, Object?>> _approvedDraft() {
   final details = <String, Map<String, Object?>>{};
   final english = <String, List<String>>{};
   final bangla = <String, List<String>>{};
   for (final line in File(
-    'docs/drafts/notices-n006-n012.md',
+    'test/fixtures/notices-n006-n012.md',
   ).readAsLinesSync()) {
     if (!line.startsWith('| n_0')) continue;
     final cells = line
@@ -201,7 +201,7 @@ void main() {
   });
 
   group('the 7 new notices are the ones you approved (D-25)', () {
-    test('every field matches docs/drafts/notices-n006-n012.md', () {
+    test('every field matches test/fixtures/notices-n006-n012.md', () {
       final approved = _approvedDraft();
       expect(approved.keys, <String>[
         for (var i = 6; i <= 12; i++) 'n_${i.toString().padLeft(3, '0')}',
