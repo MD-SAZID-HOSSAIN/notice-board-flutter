@@ -1,0 +1,62 @@
+{
+  "notices": {
+    "title": "Notices",
+    "mark_all_read": "Mark all read",
+    "new_label": "New"
+  },
+  "filter": {
+    "all": "All",
+    "unread": "Unread",
+    "unread_count": {
+      "one": "{} unread notice",
+      "other": "{} unread notices"
+    }
+  },
+  "category": {
+    "exams": "Exams",
+    "classes": "Classes",
+    "general": "General"
+  },
+  "notice": {
+    "when_today": "Today, {time}",
+    "when_yesterday": "Yesterday, {time}",
+    "when_date": "{date}, {time}",
+    "subtitle": "{when} · {category}",
+    "state_unread": "Unread",
+    "state_read": "Read",
+    "hint_open": "Double tap to open",
+    "hint_close": "Double tap to close"
+  },
+  "language": {
+    "label": "বাংলা",
+    "tooltip": "Switch to Bangla"
+  },
+  "loading": {
+    "semantics": "Loading notices"
+  },
+  "save_failed": {
+    "message": "Couldn't mark as read",
+    "message_many": "Couldn't mark notices as read",
+    "retry": "Retry"
+  },
+  "empty": {
+    "title": "No notices yet",
+    "message": "New notices from your school show up here"
+  },
+  "caught_up": {
+    "title": "You're all caught up",
+    "message": "You have no unread notices."
+  },
+  "error": {
+    "title": "Couldn't load notices",
+    "message": "Check your connection and try again.",
+    "message_other": "Something went wrong. Please try again.",
+    "retry": "Retry"
+  },
+  "debug": {
+    "title": "Mock API controls",
+    "fail_next_load": "Fail the next load",
+    "fail_next_save": "Fail the next save",
+    "empty_next_load": "Empty the next load"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "notices": {
+    "title": "নোটিশ",
+    "mark_all_read": "সব পড়া হিসেবে চিহ্নিত করুন",
+    "new_label": "নতুন"
+  },
+  "filter": {
+    "all": "সব",
+    "unread": "অপঠিত",
+    "unread_count": {
+      "one": "{} টি অপঠিত নোটিশ",
+      "other": "{} টি অপঠিত নোটিশ"
+    }
+  },
+  "category": {
+    "exams": "পরীক্ষা",
+    "classes": "ক্লাস",
+    "general": "সাধারণ"
+  },
+  "notice": {
+    "when_today": "আজ, {time}",
+    "when_yesterday": "গতকাল, {time}",
+    "when_date": "{date}, {time}",
+    "subtitle": "{when} · {category}",
+    "state_unread": "অপঠিত",
+    "state_read": "পঠিত",
+    "hint_open": "খুলতে দুইবার ট্যাপ করুন",
+    "hint_close": "বন্ধ করতে দুইবার ট্যাপ করুন"
+  },
+  "language": {
+    "label": "English",
+    "tooltip": "ইংরেজিতে পরিবর্তন করুন"
+  },
+  "loading": {
+    "semantics": "নোটিশ লোড হচ্ছে"
+  },
+  "save_failed": {
+    "message": "পঠিত হিসেবে চিহ্নিত করা যায়নি",
+    "message_many": "নোটিশগুলো পঠিত হিসেবে চিহ্নিত করা যায়নি",
+    "retry": "আবার চেষ্টা করুন"
+  },
+  "empty": {
+    "title": "এখনও কোনো নোটিশ নেই",
+    "message": "আপনার স্কুলের নতুন নোটিশ এখানে দেখা যাবে"
+  },
+  "caught_up": {
+    "title": "আপনার সব নোটিশ পড়া হয়ে গেছে",
+    "message": "আপনার কোনো অপঠিত নোটিশ নেই।"
+  },
+  "error": {
+    "title": "নোটিশ লোড করা যায়নি",
+    "message": "আপনার ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।",
+    "message_other": "কিছু একটা ভুল হয়েছে। আবার চেষ্টা করুন।",
+    "retry": "আবার চেষ্টা করুন"
+  },
+  "debug": {
+    "title": "মক এপিআই নিয়ন্ত্রণ",
+    "fail_next_load": "পরের লোড ব্যর্থ করুন",
+    "fail_next_save": "পরের সেভ ব্যর্থ করুন",
+    "empty_next_load": "পরের লোডে খালি তালিকা দিন"
+  }
+}
